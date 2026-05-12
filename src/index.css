@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Big+Shoulders:opsz,wght@10..72,100..900&display=swap');
+@import "tailwindcss";
+
+:root {
+  --bg-color: #f3f3ee; /* Off-white cream background */
+  --text-dark: #2d3a27; /* Deep olive/black from the image */
+}
+
+body {
+  background-color: var(--bg-color);
+  margin: 0;
+  overflow-x: hidden;
+  font-family: 'Big Shoulders Display', sans-serif;
+}
+
+/* Subtle Grid background */
+.grid-bg {
+  background-size: 20% 100%;
+  background-image: linear-gradient(to right, rgba(0,0,0,0.03) 1px, transparent 1px);
+}
+
+/* Gradient Blobs */
+.blob-red {
+  background: radial-gradient(circle, rgba(255,100,50,0.4) 0%, transparent 70%);
+  filter: blur(60px);
+}
+
+.blob-blue {
+  background: radial-gradient(circle, rgba(100,180,255,0.3) 0%, transparent 70%);
+  filter: blur(60px);
+}
+
+
+.font-bigShoulders {
+  font-family: "Big Shoulders", sans-serif;
+}
